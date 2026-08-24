@@ -5,7 +5,7 @@ import dev.arsngrobg.luam.parser.LuaSourcePosition
 import kotlin.system.exitProcess
 
 fun main(argv: Array<String>) {
-    val src = LuaSource.ofFile("./examples/1-hello-world.lua")
+    var src = LuaSource.ofFile("../examples/1-hello-world.lua")
     println(src.eof)
     println(src.lastIndex)
 
