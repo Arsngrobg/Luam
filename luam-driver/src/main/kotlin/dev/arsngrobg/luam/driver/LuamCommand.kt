@@ -51,10 +51,7 @@ class LuamCommand : CliktCommand("luam") {
         by option("--format")
                .convert { fmts ->
                    val pairs = fmts.split(",").map {
-                       val asInt = it.trim()
-                                     .toUIntOrNull()
-                                     ?:fail("Format arg must be an uint")
-                           asInt
+                       it.trim().toUIntOrNull()?:fail("Format arg must be an uint")
                    }
 
                    when (pairs.size) {
